@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# System and editor files
+.DS_Store
+.vscode/
+.idea/
+.python-version
+
+# Temporary dataset archive (lab 2)
+lab2/data/*.zip

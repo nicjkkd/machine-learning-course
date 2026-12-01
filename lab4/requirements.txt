@@ -1,0 +1,13 @@
+# Лабораторна робота №4 — версії бібліотек, з якими виконано ноутбук (Python 3.12)
+numpy==2.5.4
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+xgboost==3.4.1
+optuna==5.0.0
+shap==0.54.1
+# для запуску ноутбука
+jupyter==1.1.1
+ipykernel==7.4.0
